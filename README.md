@@ -1,43 +1,50 @@
-<div align="center">
-  <img src="assets/github-banner.png" width="100%" alt="Jecena Shree - Biomedical Engineering Portfolio"/>
-</div>
+<p align="center">
+  <img
+    src="./assets/professional%20pink-blue%20banner.jpeg"
+    width="100%"
+    alt="Jecena Shree Professional Pink Blue Banner"
+  />
+</p>
 
 <h1 align="center">Jecena Shree P.</h1>
 
 <h3 align="center">
-  Biomedical Engineering Student | AI & Healthcare Technology Enthusiast
+  Biomedical Engineering Student | Exploring AI, Healthcare Technology & Innovation
 </h3>
 
 <p align="center">
-  Exploring the intersection of Biomedical Engineering, Artificial Intelligence and Healthcare Innovation.
+  <i>Building meaningful things with curiosity, creativity & code.</i>
 </p>
 
 <p align="center">
   <a href="https://github.com/jecenashree11-ux">
-    <img src="https://img.shields.io/badge/GitHub-Profile-243B5A?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Profile-243B5A?style=flat-square&logo=github&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/Focus-Healthcare%20Technology-F6DCE5?style=flat-square&labelColor=243B5A" alt="Healthcare Technology"/>
-  <img src="https://img.shields.io/badge/Interest-Artificial%20Intelligence-DCEAF7?style=flat-square&labelColor=243B5A" alt="Artificial Intelligence"/>
+  <img src="https://img.shields.io/badge/Domain-Biomedical%20Engineering-F6DCE5?style=flat-square" />
+  <img src="https://img.shields.io/badge/Exploring-AI%20%26%20Healthcare-DCEAF7?style=flat-square" />
 </p>
 
 ---
 
 ## About Me
 
-Hello! I'm **Jecena Shree P.**, a third-year Biomedical Engineering student at Sri Manakula Vinayagar Engineering College, Pondicherry, India.
+Hello! I'm **Jecena Shree**, a third-year B.Tech Biomedical Engineering student at Sri Manakula Vinayagar Engineering College, Pondicherry, India.
 
-I am interested in combining engineering, programming and emerging technologies to explore innovative healthcare solutions.
+I'm interested in exploring how engineering, programming, and intelligent technologies can contribute to healthcare innovation.
 
-My interests include:
+My interests bring together biomedical engineering, artificial intelligence, medical devices, and software development.
 
-- Biomedical Engineering and Medical Devices
+I enjoy learning new technologies, experimenting with ideas, and developing my technical foundations through practical coding and project exploration.
+
+### My Areas of Interest
+
+- Biomedical Engineering and Medical Instrumentation
 - Artificial Intelligence and Machine Learning
 - Healthcare Technology and Digital Health
-- Python Programming and Problem Solving
-- IoT and Embedded Systems
-- Biosensors and Biomedical Instrumentation
-
-I enjoy learning new technologies, developing ideas and exploring how engineering can contribute to better healthcare.
+- Python Programming and Software Development
+- Internet of Things (IoT)
+- Biosensors and Embedded Systems
+- Medical Devices and Healthcare Innovation
 
 ---
 
@@ -45,80 +52,105 @@ I enjoy learning new technologies, developing ideas and exploring how engineerin
 
 ### Programming Languages
 
-<p>
-  <img src="https://img.shields.io/badge/Python-243B5A?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C-243B5A?style=flat-square&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/Java%20Basics-243B5A?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-</p>
+| Technology | Experience |
+|---|---|
+| Python | Fundamentals and coding practice |
+| C | Basic programming |
+| Java | Basic programming |
 
-### Biomedical & Healthcare Technology
+### Artificial Intelligence
+
+- Artificial Intelligence fundamentals
+- Machine Learning fundamentals
+- Deep Learning fundamentals
+- Exploring AI applications in healthcare
+
+### Biomedical Engineering
 
 - Biomedical Instrumentation
 - Medical Devices
 - Healthcare Technology
-- Biosensors and Digital Health
-
-### Artificial Intelligence
-
-- Artificial Intelligence Fundamentals
-- Machine Learning Fundamentals
-- Deep Learning Fundamentals
-- AI Applications in Healthcare
+- Biosensors
+- Biomedical Applications
 
 ### Hardware & Embedded Systems
 
-<p>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
-  <img src="https://img.shields.io/badge/IoT-243B5A?style=flat-square&logo=internetofthings&logoColor=white" alt="IoT"/>
-  <img src="https://img.shields.io/badge/Embedded%20Systems-243B5A?style=flat-square" alt="Embedded Systems"/>
-</p>
+- Arduino fundamentals
+- Internet of Things (IoT)
+- Sensor-based systems
+- Embedded Systems fundamentals
 
 ### Development Tools
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-243B5A?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,python,c,java,arduino" />
 </p>
+
+- Git and GitHub
+- Visual Studio Code
+- Python development environment
 
 ---
 
 ## Featured Projects
 
-### 01. SynOrgAI
+### 1. SynOrgAI
 **Self-Evolving Synthetic Digital Organ**
 
-An exploratory project focused on the concept of a synthetic digital organ, combining biomedical engineering and emerging intelligent technologies.
+An exploratory project concept focused on the intersection of artificial intelligence and biomedical engineering.
 
-**Focus Areas:** Biomedical Engineering | AI | Healthcare Innovation
+**Focus Areas:**
+- Artificial Intelligence
+- Biomedical Engineering
+- Digital Healthcare Innovation
 
-**Status:** Private project – development details are not publicly available.
+*Project status: Private project. Source code and internal implementation details are not publicly available.*
 
-### 02. AKI-Guard
-**Acute Kidney Injury Monitoring Concept**
+### 2. AKI-Guard
+**Acute Kidney Injury Monitoring and Prediction Concept**
 
-A biomedical engineering project exploring approaches to acute kidney injury monitoring and early risk awareness.
+A biomedical engineering project concept exploring monitoring and predictive approaches related to acute kidney injury.
 
-**Focus Areas:** Healthcare Technology | Biomedical Engineering | Monitoring
+**Focus Areas:**
+- Biomedical Monitoring
+- Healthcare Technology
+- Physiological Parameters
+- Embedded Systems
 
-**Status:** Private project – development details are not publicly available.
+*Project status: Private project. Source code and internal implementation details are not publicly available.*
 
-### 03. Python Coding Practice
+### 3. Python Coding Practice
 
-A collection of Python programming exercises and practice programs covering fundamental programming concepts.
+A public repository containing Python programming exercises and foundational coding practice.
 
-**Focus Areas:** Python | Programming Fundamentals | Problem Solving
+**Topics explored:**
+- Arithmetic operations
+- Number systems
+- Type conversion
+- Basic Python programs
+- Programming fundamentals
 
-[View Repository](https://github.com/jecenashree11-ux/python-coding)
+<p>
+  <a href="https://github.com/jecenashree11-ux/python-coding">
+    <img src="https://img.shields.io/badge/View%20Repository-Python%20Coding-243B5A?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ## Currently Learning
 
-- Python programming and problem solving
-- Artificial Intelligence and Machine Learning fundamentals
-- Biomedical instrumentation and medical devices
-- IoT and embedded systems
-- Healthcare technology applications
+I'm continuously developing my knowledge in:
+
+- Python Programming
+- Problem Solving and Logical Thinking
+- Artificial Intelligence and Machine Learning
+- Deep Learning Fundamentals
+- Biomedical Instrumentation
+- IoT and Embedded Systems
+- Healthcare Technology Applications
+
+My goal is to strengthen my programming foundations while exploring meaningful applications of technology in healthcare.
 
 ---
 
@@ -126,29 +158,37 @@ A collection of Python programming exercises and practice programs covering fund
 
 **B.Tech – Biomedical Engineering**
 
-Sri Manakula Vinayagar Engineering College
+Sri Manakula Vinayagar Engineering College  
+Pondicherry, India
 
 Third Year
-
-Pondicherry, India
 
 ---
 
 ## GitHub Statistics
 
-<div align="center">
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=jecenashree11-ux&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=243B5A&text_color=52677F&icon_color=D88BAA"
+    height="165"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jecenashree11-ux&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=243B5A&text_color=52677F"
+    height="165"
+    alt="Most Used Languages"
+  />
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jecenashree11-ux&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=243B5A&text_color=34495E&icon_color=D88CA8" alt="GitHub statistics"/>
+### Contribution Activity
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jecenashree11-ux&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=243B5A&text_color=34495E" alt="Top programming languages"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jecenashree11-ux&bg_color=FFFFFF&color=243B5A&line=D88CA8&point=5D86B5&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
-
-</div>
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=jecenashree11-ux&bg_color=FFFFFF&color=243B5A&line=D88BAA&point=52677F&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Activity"
+  />
+</p>
 
 ---
 
@@ -156,16 +196,14 @@ Pondicherry, India
 
 <p align="center">
   <a href="https://github.com/jecenashree11-ux">
-    <img src="https://img.shields.io/badge/GitHub-243B5A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-243B5A?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-<div align="center">
-
-**Building meaningful things with curiosity, creativity & code.**
-
-Biomedical Engineering | AI | Healthcare Innovation
-
-</div>
+<p align="center">
+  <b>Building meaningful things with curiosity, creativity & code.</b>
+  <br />
+  <i>Exploring possibilities at the intersection of Biomedical Engineering and Technology.</i>
+</p>
